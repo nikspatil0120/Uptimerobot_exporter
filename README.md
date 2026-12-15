@@ -1,6 +1,22 @@
 # uptimerobot.com prometheus exporter
 
+Expose uptimerobot.com metrics for prometheus and visualize it in Grafana
+
 [![Docker Image CI](https://github.com/lekpamartin/uptimerobot_exporter/actions/workflows/dockerimage.yml/badge.svg)](https://github.com/lekpamartin/uptimerobot_exporter/actions/workflows/dockerimage.yml)
+
+## Table of contents
+
+- [Rate limits](#rate-limits)
+- [Requirements](#requirements)
+- [Running](#running)
+- [Docker](#docker)
+- [Others](#others)
+- [Exported data](#exported-data)
+- [Migration from the v2 API based versions](#migration-from-the-v2-api-based-versions)
+- [Grafana / Prometheus](#grafana--prometheus)
+- [Docs](#docs)
+
+---
 
 ![Grafana Dashboard](dashboards/dashboard.PNG?raw=true "Grafana Dashboard")
 
@@ -141,3 +157,11 @@ python files/exporter.py -h
 ## Docs
 
 Forked from https://github.com/hnrd/uptimerobot_exporter.git
+
+## Contributing
+
+Open an issue before a large change.
+
+## License
+
+`Apache-2.0` — see [LICENSE](LICENSE), which is the original licence and has not been modified.
